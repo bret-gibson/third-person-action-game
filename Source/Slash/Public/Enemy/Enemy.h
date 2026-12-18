@@ -151,6 +151,10 @@ private:
 	UPROPERTY(EditAnywhere, Category = "AI|Movement", meta = (ClampMin = "0", AllowPrivateAccess = "true"))
 	float ChasingMaxWalkSpeed = 300.f;
 
+	/** Stands still until it first notices a target, then fights and patrols like any other enemy */
+	UPROPERTY(EditAnywhere, Category = "AI|Movement", meta = (AllowPrivateAccess = "true"))
+	bool bStartsIdle = false;
+
 public:
 	FORCEINLINE float GetSoulSpawnZOffset() const { return SoulSpawnZOffset; }
 
